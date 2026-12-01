@@ -1,0 +1,14 @@
+#######################################
+# Syntax Coloring Map SafeLCD1602_Rus
+#######################################
+
+SafeLCD1602_Rus	KEYWORD1
+
+begin	KEYWORD2
+printLine	KEYWORD2
+printRus	KEYWORD2
+refreshHealth	KEYWORD2
+recoverBus	KEYWORD2
+setBacklight	KEYWORD2
+clear	KEYWORD2
+setCursor	KEYWORD2
